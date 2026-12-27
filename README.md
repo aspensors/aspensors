@@ -1,36 +1,45 @@
-![aspensors — Linux, networks, security](banner.svg)
+<h1 align="center">🐧 aspensors / linux &amp; security</h1>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,go,js,html,css&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,go,js,html,css&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=py,go,js,html,css" height="44" alt="Languages" />
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arch,linux,bash,powershell,git,githubactions&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=arch,linux,bash,powershell,git,githubactions&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=arch,linux,bash,powershell,git,githubactions" height="44" alt="Systems and tools" />
+  </picture>
+</div>
+
+<br />
 
 <p align="center">
-  <a href="https://github.com/aspensors/arch-security-audit"><img alt="Arch Linux" src="https://img.shields.io/badge/Arch_Linux-101c32?style=flat-square&amp;logo=archlinux&amp;logoColor=5eead4" /></a>
-  <img alt="Python projects" src="https://img.shields.io/badge/Python-101c32?style=flat-square&amp;logo=python&amp;logoColor=76a9f5" />
-  <img alt="Focus: networks and security" src="https://img.shields.io/badge/Focus-networks_%26_security-101c32?style=flat-square&amp;labelColor=153143&amp;color=153143" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=aspensors&amp;theme=tokyonight&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;hide=issues" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=aspensors&amp;theme=default&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;hide=issues&amp;bg_color=f6f8fa&amp;title_color=0969da&amp;icon_color=0969da&amp;text_color=24292f" />
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=aspensors&amp;theme=tokyonight&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;hide=issues" height="165" alt="aspensors GitHub stats" />
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aspensors&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aspensors&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;bg_color=f6f8fa&amp;title_color=0969da&amp;text_color=24292f" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aspensors&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" height="165" alt="aspensors top languages" />
+  </picture>
 </p>
 
-### Привет, я aspensors
+<br />
 
-Учусь на первом курсе колледжа по направлению «Информационная безопасность». Моя основная ОС — **Arch Linux**. Развиваю проекты на Python, изучаю сети и безопасность Linux через практику.
-
-Мне интересны инструменты, которые помогают разобраться в проблеме: показывают наблюдения, объясняют результат и честно обозначают ограничения.
-
-### Проекты
-
-| Проект | Что делает |
-| :--- | :--- |
-| **[arch-security-audit](https://github.com/aspensors/arch-security-audit)** | Проверки настроек Linux: nftables, SSH, обновления, привилегии и SUID/SGID. Объяснения, JSON, деморежим и автоматические тесты. |
-| **[net-diag](https://github.com/aspensors/net-diag)** | Диагностика DNS, TCP, TLS/SNI и HTTPS. Консольный и графический интерфейсы, отчёты JSON и пояснения к результатам. |
-
-### Сейчас разбираюсь
-
-- **Linux:** права доступа, службы и конфигурация системы.
-- **Сети:** DNS, соединения TCP и поведение TLS/HTTPS.
-- **Разработка:** понятные CLI, обработка ошибок, тесты и документация.
-
-### Как работаю над проектами
-
-Собираю факты → разбираю ограничения → проверяю результат → описываю, как его воспроизвести.
-
-Предложения по улучшению и сообщения об ошибках можно оставлять в Issues соответствующего проекта. Личные данные и реальные конфиги перед публикацией лучше обезличивать.
-
----
-
-<p align="center"><sub>Information security student · Arch Linux user · Building tools for Linux and network diagnostics</sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aspensors/aspensors/refs/heads/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aspensors/aspensors/refs/heads/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/aspensors/aspensors/refs/heads/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
